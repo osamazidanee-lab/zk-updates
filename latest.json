@@ -1,6 +1,6 @@
 {
-  "version": "5.3.2",
-  "notes": "إصلاح مقاس نافذة البرنامج ليتناسب مع الشاشة الفعلية (بدل مقاس ثابت قد يخرج عن حدود بعض الشاشات)، ونفس الإصلاح على كل النوافذ الفرعية.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.2.exe",
-  "sha256": "72d5f93787c8cd2e1f32af77105d139c3f2ecdcd7cd7a851942eb12192fc9841"
+  "version": "5.3.3",
+  "notes": "تكبير أيقونات الشريط العلوي مع حركة زجاجية حقيقية (ارتفاع وتوهّج عند المرور، انكماش عند الضغط).",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.3.exe",
+  "sha256": "27c39b82e0941ba854ee62ee3e58378f1319c839b10f1623d64fdb7283f9455d"
 }
