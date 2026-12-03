@@ -1,6 +1,6 @@
 {
-  "version": "5.3.3",
-  "notes": "تكبير أيقونات الشريط العلوي مع حركة زجاجية حقيقية (ارتفاع وتوهّج عند المرور، انكماش عند الضغط).",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.3.exe",
-  "sha256": "27c39b82e0941ba854ee62ee3e58378f1319c839b10f1623d64fdb7283f9455d"
+  "version": "5.3.4",
+  "notes": "تشخيص حقيقي لسبب فشل فحص التحديث (يظهر السبب الفعلي بدل رسالة غامضة عند تعذّر الوصول للخادم).",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.4.exe",
+  "sha256": "e96c3b188249dfd0d24598dcf0d4db4f0649fdd199929ad82f9126f5585eca45"
 }
