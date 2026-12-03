@@ -1,6 +1,6 @@
 {
-  "version": "5.3.8",
-  "notes": "سحب/إرسال الاسم العربي كاملاً من جهاز البصمة، تنبيه عند قصّ اسم طويل، تقليل حجم المثبّت (~20% أصغر عبر UPX وحذف Pillow)، وترجمة أزرار متكررة بالواجهة.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.8.exe",
-  "sha256": "4f662aa41dbf7aa44fee6f202872b2c520f8b3bfd15da3c27413d9fe3d396122"
+  "version": "5.3.9",
+  "notes": "إتمام ترجمة الواجهة للإنجليزية (عناوين الصفحات وأزرار الحوارات)، منع تكبّر النافذة عن حجم الشاشة، تذكّر كلمات السر افتراضياً (مفعّل من البداية)، وشاشة جديدة \"شجرة التربيط\" تعرض حالة اتصال القاعدة والترخيص وأجهزة البصمة وربط الجوال وتيليجرام بنظرة واحدة.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.9.exe",
+  "sha256": "5e9c93471b68374e3756d12cdabc737b0b76b6b4931d3cb5958df80585ead5e1"
 }
