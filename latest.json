@@ -1,6 +1,6 @@
 {
-  "version": "5.3.23",
-  "notes": "بداية التصميم الجديد للشاشة الرئيسية (حسب الصور المعتمدة): شريط علوي داكن مجمّع بالأقسام + شريط ذهبي رفيع، بطاقات الإحصائيات صارت فيها شارة أيقونة ملوّنة، وصف جديد يعرض أرصدة الإجازات وحالة الأجهزة، وتذييل في أسفل الشاشة الرئيسية.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.23.exe",
-  "sha256": "1c059ced6ff24cc232a8c5057d99276c37b058c769033b497dbdc5a6da7c66f6"
+  "version": "5.3.24",
+  "notes": "إضافة زر «تصدير Excel» لكل الجداول اللي كانت ناقصته (الإجازات، السلف والقروض، المكافآت والخصومات، المستخدمون، أجهزة البصمة، الأقسام، الورديات) — صار كل جدول بالبرنامج فيه تصدير Excel/PDF/CSV.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.24.exe",
+  "sha256": "765637a278aa7406cfe4c52060e11908f937d94734fb806250ad47a9f632701f"
 }
