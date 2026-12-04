@@ -1,6 +1,6 @@
 {
-  "version": "5.3.11",
-  "notes": "إصلاح الشريط العلوي: زر الرئيسية صار بصفّه الخاص (ما عاد ينطلع عن حدود الشاشة أبداً)، وأيقونات الأقسام (الموظفون، الأقسام، الإجازات...) صارت موزّعة على صفّين بدل صفّ واحد طويل كان يفيض ويُقطع من طرفي الشاشة على شاشات اللابتوب الأصغر. شجرة التربيط صار كل عنصر فيها بأيقونة ملوّنة خاصة فيه بدل سطر نص فاضي.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.11.exe",
-  "sha256": "0fd260b4abf929544d2c727c9117d640ced4f723d83c67ade38d7be3c23e3516"
+  "version": "5.3.12",
+  "notes": "إزالة دعم Hikvision مؤقتاً (رح يرجع بتحديث منفصل لاحقاً)، وتصميم ملكي جديد (كحلي + ذهبي) لكل شاشات البرنامج بدل الألوان النيلية الفاتحة.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.12.exe",
+  "sha256": "1c97ab36e370e333d12c4e0f068003b4e5f8dd327f7cba8603523c1ab6de3548"
 }
