@@ -1,6 +1,6 @@
 {
-  "version": "5.3.12",
+  "version": "5.3.13",
   "notes": "إزالة دعم Hikvision مؤقتاً (رح يرجع بتحديث منفصل لاحقاً)، وتصميم ملكي جديد (كحلي + ذهبي) لكل شاشات البرنامج بدل الألوان النيلية الفاتحة.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.12.exe",
-  "sha256": "1c97ab36e370e333d12c4e0f068003b4e5f8dd327f7cba8603523c1ab6de3548"
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.13.exe",
+  "sha256": "2b34445147d3e77cb48743b211c6b57a61298b32c936d96447dbc8c383144f91"
 }
