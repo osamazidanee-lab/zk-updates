@@ -1,6 +1,6 @@
 {
-  "version": "5.3.14",
-  "notes": "إصلاح تعليق البرنامج عند الإغلاق (النسخ الاحتياطي صار بخيط منفصل)، تخفيف استهلاك المعالج (توقّف رسم الخلفية المتحركة عند التصغير)، وإصلاح احتمال عدم تحديث مقاس النافذة تلقائياً مع الشاشة الحقيقية.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.14.exe",
-  "sha256": "52a5f3f9d2e20e57774b9a39a7dd75be97e2a4236ce4cd70822d5e558af3eafa"
+  "version": "5.3.18",
+  "notes": "تكبير/تصغير يدوي كامل للنافذة الرئيسية (بلا أي حد يفرضه البرنامج)، رجوع دعم أجهزة Hikvision مع إصلاح استخدامه الفعلي بكل الأزرار (سحب/إرسال/ضبط وقت)، وتصميم جديد لشاشة أجهزة البصمة ببطاقات وحالة اتصال حيّة وزر سحب اسم الجهاز تلقائياً.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.18.exe",
+  "sha256": "4c241e5533e7b49f8411b60b47584c5d62e3480b98b6307b0029f29f0b1e6da9"
 }
