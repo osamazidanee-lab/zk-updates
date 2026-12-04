@@ -1,6 +1,6 @@
 {
-  "version": "5.3.20",
-  "notes": "الأيقونات (الشريط العلوي وبلاطات الرئيسية) صارت تكبر وتصغر تلقائياً مع تكبير/تصغير النافذة يدوياً، بدل حجم ثابت دائماً — أول خطوة من إعادة تصميم الصفحة الرئيسية المتفق عليها.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.20.exe",
-  "sha256": "390e7af9786bd87e38be0717caa219aa9b59512e81d2b8d370b0e36fef787b9c"
+  "version": "5.3.21",
+  "notes": "إصلاح اختفاء بعض أيقونات الصفحة الرئيسية (خصوصاً مجموعة «الإدارة»): كانت تُقصّ من الإطار عند ضيق المساحة بدل أن تلتف لسطر جديد. الآن تلتف تلقائياً فما تختفي أي أيقونة مهما كان مقاس النافذة.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.21.exe",
+  "sha256": "b8d67bc68cab1bc712f9e83410d8904a86eae6a96d30b55c966806592d1dd41a"
 }
