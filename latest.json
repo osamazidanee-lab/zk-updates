@@ -1,6 +1,6 @@
 {
-  "version": "5.3.43",
-  "notes": "لون مميّز لكل قسم يظهر بقائمة الأقسام وقائمة الموظفين (الموظف غير النشط يبقى رمادياً). نافذة إضافة/تعديل القسم فيها الآن زر منتقي ألوان بصري.",
-  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.43.exe",
-  "sha256": "6a228a09f5eba8dfa877fec3c30c64e1a6707987a3ac72b290e6c0065ce90d38"
+  "version": "5.3.44",
+  "notes": "زر \"🔄 سحب من جهاز البصمة\" جديد بأعلى بطاقة الموظف الشخصية — يسحب أحدث بصمات هذا الموظف من الجهاز المسجَّل مباشرة بلا حاجة للذهاب لصفحة الأجهزة.",
+  "url": "https://raw.githubusercontent.com/osamazidanee-lab/zk-updates/main/downloads/OZ_HR_Setup_5.3.44.exe",
+  "sha256": "1786aeaaa71ecf5ceaa32261e2fb5d0b4df7b0f2cd58248f6ff7044dc2138151"
 }
